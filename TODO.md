@@ -163,6 +163,8 @@ committed — see the standing rule in `CLAUDE.md`.
 | lab.78 | #0129    | — | docs(todo): record #0128 (#0129) | This row; SHA is the commit that adds it |
 | lab.79 | #0130    | `0fe8167` | chore: commit the Next.js agent-rules block in AGENTS.md (#0130) | Branch `chore/nextjs-agent-rules`. Head Designer approved 2026-11-22. Block is written by `next dev` (Next 16); committed so the tree stays clean. Docs only |
 | lab.80 | #0131    | — | docs(todo): record #0130 (#0131) | This row; SHA is the commit that adds it |
+| lab.81 | #0132    | `4aae2c5` | docs: add workflow kit v0.1.0 (agent rules, session protocol, status notes) (#0132) | Branch `chore/workflow-kit`. Adds `.workflow/` and a kit section in `CLAUDE.md`. Docs only. Owner asked 2026-12-14 |
+| lab.82 | #0133    | — | docs(todo): record #0132 (#0133) | This row; SHA is the commit that adds it |
 
 ---
 
